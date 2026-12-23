@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "DotnetPractice": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "api/orders/5",
+      "applicationUrl": "http://localhost:5080",
+      "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" }
+    }
+  }
+}
