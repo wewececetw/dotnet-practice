@@ -7,7 +7,7 @@
 | [第 1 課](lessons/01-csharp-basics.md) | `var` 與強型別、`int?` 與 `??`、LINQ 延遲執行 |
 | [第 2 課](lessons/02-web-api.md) | Route、請求驗證 |
 | [第 3 課](lessons/03-dependency-injection.md) | DI、三種生命週期 |
-| [第 4 課](lessons/04-ef-core.md) | EF Core 的 `Add()` 與 `SaveChanges()` |
+| [第 4 課](lessons/04-ef-core.md) | EF Core 的 `Add()` 與 `SaveChanges()`、Change Tracking、`AsNoTracking()`、`Include()` |
 
 ## 執行
 
@@ -20,5 +20,5 @@ dotnet run
 API 會跑在 `http://localhost:5080`。
 
 ```bash
-curl -X POST http://localhost:5080/api/db-orders/500
+curl -X POST http://localhost:5080/api/db-orders/500/Ming
 ```
